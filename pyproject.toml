@@ -1,0 +1,11 @@
+[project]
+name = "second-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "astro>=0.2.7",
+    "dbt-core>=1.11.8",
+    "dbt-snowflake>=1.11.4",
+]
